@@ -1,0 +1,56 @@
+{
+    "random_seed": 42,
+    "train_shape": [
+        398,
+        30
+    ],
+    "validation_shape": [
+        85,
+        30
+    ],
+    "test_shape": [
+        86,
+        30
+    ],
+    "feature_count": 30,
+    "feature_names": [
+        "mean radius",
+        "mean texture",
+        "mean perimeter",
+        "mean area",
+        "mean smoothness",
+        "mean compactness",
+        "mean concavity",
+        "mean concave points",
+        "mean symmetry",
+        "mean fractal dimension",
+        "radius error",
+        "texture error",
+        "perimeter error",
+        "area error",
+        "smoothness error",
+        "compactness error",
+        "concavity error",
+        "concave points error",
+        "symmetry error",
+        "fractal dimension error",
+        "worst radius",
+        "worst texture",
+        "worst perimeter",
+        "worst area",
+        "worst smoothness",
+        "worst compactness",
+        "worst concavity",
+        "worst concave points",
+        "worst symmetry",
+        "worst fractal dimension"
+    ],
+    "target_names": [
+        "malignant",
+        "benign"
+    ],
+    "class_mapping": {
+        "0": "malignant",
+        "1": "benign"
+    }
+}
